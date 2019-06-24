@@ -1,0 +1,33 @@
+Everything we know about Ranged attack tables so far in WoW Classic.
+
+* [Officially confirmed by Blizzard](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Tables#officially-confirmed-by-blizzard)
+* [Critical Strike](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Tables#critical-strike)
+* [Test Breakdown](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Tables#test-breakdown)
+
+
+Officially confirmed by Blizzard
+---
+Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/12
+
+* Creatures at your level have a 5% chance to Dodge your attacks. Each additional level the target has over the player grants them 0.5% additional chance to dodge. (So 6.5% chance to Dodge for creatures 3 levels above the player.)
+* Creatures that are 3 levels above the player have a 14% Parry chance.
+* Players have an 8% chance to miss a creature that is 3 levels above them.
+* Critical Strike chance is reduced by 1% per each additional level the target has over the player. (So if you have a 4% chance to crit an at-level target, you have a 1% chance to crit a +3-level target.)
+
+Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/32
+
+* There is some code in 1.12 that explicitly adds a modifier that causes the first 1% of +hit gained from talents or gear to be ignored against monsters with more than 10 Defense Skill above the attacking player’s Weapon Skill. This means that the so-called “hit cap” is in effect 9% rather than 8% for a player with 300 Weapon Skill fighting a level 63 monster with a Defense Skill of 315. With a Weapon Skill of 305, such as from Sword Specialization (Humans) or Axe Specialization (Orcs), this hit modifier is no longer in place against +3 level monsters, provided that you are using the appropriate weapon type to gain the passive bonus. Needless to say, this makes +Weapon Skill very good against raid-level monsters.
+
+Critical Strike
+---
+Referenced here: https://github.com/magey/classic-warrior/wiki/Attack-table#critical-strike
+> This means you still have -3% suppression (300-315)*0.2% to your critical strike chance even with +5 weapon skill vs. +3 levels mobs. Effectively, your crit suppression at +5 weapon skill vs. +3 mobs is -3.2% since your spell book crit will also include the 0.2% crit chance you get from the weapon skill (which will only work against players).
+
+Test Breakdown
+---
+**Note:** Tests are white hits only.
+
+Player (level)          | Skill	| Crit   | (Target level) | Attacks | Log
+-- | -- | -- | -- | -- | --
+WatchYourSixx#0872 (15) | 80/80 | 4.00%	 | (20)	          | 582	    | [link](https://github.com/watchyoursixx/classic-hunter/files/3321651/Watchyoursixx_troll_plus35skill_log.txt)
+WatchYourSixx#0872 (10)	| 50/50	| 4.66%  | (30)	          | 566     | [link](https://github.com/watchyoursixx/classic-hunter/files/3321650/Watchyoursixx_orc_plus3_log.txt)
