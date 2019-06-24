@@ -27,7 +27,24 @@ Test Breakdown
 ---
 **Note:** Tests are white hits only.
 
+Target at +3 levels, +5 weapon skill (n=582)
+---
 Player (level)          | Skill	| Crit   | (Target level) | Attacks | Log
 -- | -- | -- | -- | -- | --
 WatchYourSixx#0872 (15) | 80/80 | 4.00%	 | (20)	          | 582	    | [link](https://github.com/watchyoursixx/classic-hunter/files/3321651/Watchyoursixx_troll_plus35skill_log.txt)
+
+* Hit: **93.13% ±2.10%** (542)
+* Crit: **0.86% ±0.77%** (5)
+* Miss: **6.01% ±1.97%** (35)
+* Block: **0.00% ±0.00%** (0)
+
+Target at +3 levels, +0 weapon skill (n=566)
+---
+Player (level)          | Skill	| Crit   | (Target level) | Attacks | Log
+-- | -- | -- | -- | -- | --
 WatchYourSixx#0872 (10)	| 50/50	| 4.66%  | (30)	          | 566     | [link](https://github.com/watchyoursixx/classic-hunter/files/3321650/Watchyoursixx_orc_plus3_log.txt)
+
+* Hit: **87.59% ±2.80%** (487)
+* Crit: **1.98% ±1.18%** (11)
+* Miss: **10.43% ±2.59%** (58)
+* Block: **0.00% ±0.00%** (0)
