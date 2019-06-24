@@ -1,9 +1,10 @@
 Everything we know about Ranged attack tables so far in WoW Classic.
 
-* [Officially confirmed by Blizzard](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Tables#officially-confirmed-by-blizzard)
-* [Critical Strike](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Tables#critical-strike)
-* [Test Breakdown](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Tables#test-breakdown)
-
+* [Officially confirmed by Blizzard](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#officially-confirmed-by-blizzard)
+* [Critical Strike](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#critical-strike)
+* [Test Breakdown](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#test-breakdown)
+  * [Target at +3 levels, +5 weapon skill (n=582)](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Tables/Ranged-Attack-Table#target-at-3-levels-5-weapon-skill-n582)
+  * [Target at +3 levels, +0 weapon skill (n=566)](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Tables/Ranged-Attack-Table#target-at-3-levels-0-weapon-skill-n566)
 
 Officially confirmed by Blizzard
 ---
