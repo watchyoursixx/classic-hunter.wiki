@@ -1,10 +1,12 @@
 Everything we know about Ranged attack tables so far in WoW Classic.
 
 * [Officially confirmed by Blizzard](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#officially-confirmed-by-blizzard)
-* [Critical Strike](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#critical-strike)
+* [Possible Attack Rolls](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table/#possible-attack-rolls)
+  * [Miss](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#miss)
+  * [Critical Strike](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#critical-strike)
 * [Test Breakdown](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#test-breakdown)
-  * [Target at +3 levels, +5 weapon skill (n=582)](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Tables/Ranged-Attack-Table#target-at-3-levels-5-weapon-skill-n582)
-  * [Target at +3 levels, +0 weapon skill (n=566)](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Tables/Ranged-Attack-Table#target-at-3-levels-0-weapon-skill-n566)
+  * [Target at +3 levels, +5 weapon skill (n=582)](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#target-at-3-levels-5-weapon-skill-n582)
+  * [Target at +3 levels, +0 weapon skill (n=566)](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#target-at-3-levels-0-weapon-skill-n566)
 
 Officially confirmed by Blizzard
 ---
@@ -18,6 +20,28 @@ Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/12
 Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/32
 
 * There is some code in 1.12 that explicitly adds a modifier that causes the first 1% of +hit gained from talents or gear to be ignored against monsters with more than 10 Defense Skill above the attacking player’s Weapon Skill. This means that the so-called “hit cap” is in effect 9% rather than 8% for a player with 300 Weapon Skill fighting a level 63 monster with a Defense Skill of 315. With a Weapon Skill of 305, such as from Sword Specialization (Humans) or Axe Specialization (Orcs), this hit modifier is no longer in place against +3 level monsters, provided that you are using the appropriate weapon type to gain the passive bonus. Needless to say, this makes +Weapon Skill very good against raid-level monsters.
+
+Possible Attack Rolls
+---
+Each time you attack a mob with a ranged attack, you have a chance to miss, get a critical strike, or hit. Currently it is unknown if all ranged attacks are on a 2 roll system, so for now we'll assume it is a 1 roll system. This basically just means the critical strike chance listed on your character sheet minus any crit suppression (see below for more on that) is the expected/observed critical chance over time. Ranged attacks also miss with a chance of 8% as detailed above from Blizzard. (see below for details)
+
+Miss
+---
+All attacks have a 5% chance to miss against equal level targets with equal level attack skill, and increases based on skill disparity. Based on blizzard's statement and the results from [here](https://github.com/magey/classic-warrior/wiki/Attack-table) we know almost exactly how hit works. Summarized and referenced from that github:
+```
+If the target is a mob and defense minus attack rating is 11 or more:
+    MissChance = 5% + (TargetLevel*5 - AttackerSkill) * 0.2%
+
+If the target is a mob and defense minus attack rating is 10 or less:
+    MissChance = 5% + (TargetLevel*5 - AttackerSkill) * 0.1%
+
+If the target is a mob below level 10:
+    MissChance = NormalMissChance * (TargetLevel / 10)
+
+If the target is a player:
+    MissChance = 5% + (PlayerDefense - AttackerSkill) * 0.04%
+```
+Which means with +5 weapon skill bonus you only have 6% chance to miss mobs 3 levels higher than you, instead of 8% with no weapon skill bonus. Additionally, as Blizzard stated you will have a 1% hit from gear penalty when the skill difference between you and the mob is greater than 10. This makes +5 skill essentially worth 3% hit.
 
 Critical Strike
 ---
