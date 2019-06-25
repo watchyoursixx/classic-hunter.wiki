@@ -63,6 +63,8 @@ List of referenced variables
 * **RaptorBonus** = Bonus damage added from raptor strike, 140 at max rank
 * **WindfuryAP** = Bonus AP added for a windfury extra attack
 
+All attacks unless stated otherwise are multiplied by these: SlayingMod * SaygeDamageMod * SilithystBuff 
+
 White hits
 ---
 
@@ -82,5 +84,6 @@ White hits
 Yellow hits
 ---
 
-Spells with Static Damage
----
+**Raptor Strike**
+
+(mAP/14 * MHSwingSpeed + OHAverageDamage + RaptorBonus)
