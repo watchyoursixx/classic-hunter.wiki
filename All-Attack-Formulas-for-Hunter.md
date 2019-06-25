@@ -1,7 +1,7 @@
 Here you can find a list of all formulas for Classic Hunter as we currently know. Will adjust formulas if something is determined to be different.
 
-* [Ranged Attacks]()
-* [Melee Attacks]()
+* [Ranged Attacks](https://github.com/watchyoursixx/classic-hunter/wiki/All-Attack-Formulas-for-Hunter#ranged-attacks)
+* [Melee Attacks](https://github.com/watchyoursixx/classic-hunter/wiki/All-Attack-Formulas-for-Hunter#melee-attacks)
   * [White hits]()
   * [Yellow hits]()
 * [Spells with Static Damage]()
@@ -25,33 +25,42 @@ List of referenced variables
 All attacks unless stated otherwise are multiplied by these: SlayingMod * RWSMod * SaygeDamageMod * SilithystBuff
 In no particular order:
 
-**Auto shot -**
+**Auto shot**
 
 (AmmoDPS * WeaponSpeed + (RAP/14 * WeaponSpeed + Scope + AverageWeaponDamage))
 
-**Aimed shot -**
+**Aimed shot**
 
 (AmmoDPS * WeaponSpeed + (RAP/14 * 2.8 + Scope + AverageWeaponDamage + AimedShotBonus))
 
-**Multi-shot -**
+**Multi-shot**
 
 GSMod * BarrageMod * (AmmoDPS * WeaponSpeed + (RAP/14 * 2.8 + Scope + AverageWeaponDamage + MultiShotBonus))
 
-**Scatter Shot -**
+**Scatter Shot**
 
 (AmmoDPS * WeaponSpeed + (RAP/14 * WeaponSpeed + Scope + AverageWeaponDamage)) * 0.5
 
-**Arcane shot -**
+**Arcane shot**
 
 (RankDmg + SpellPower * 1.5/3.5)
 
-**Serpent Sting -**
+**Serpent Sting**
 
 (RankDmg + SpellPower * 15/15) divide by 5 to get per tick damage
 
-**Volley -**
+**Volley**
 
 (RankDmg + SpellPower * 1/3)
 
 Melee Attacks
+---
+
+White hits
+---
+
+Yellow hits
+---
+
+Spells with Static Damage
 ---
