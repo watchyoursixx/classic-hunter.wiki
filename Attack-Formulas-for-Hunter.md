@@ -55,9 +55,29 @@ GSMod * BarrageMod * (AmmoDPS * WeaponSpeed + (RAP/14 * 2.8 + Scope + AverageWea
 
 Melee Attacks
 ---
+List of referenced variables
+* **MHSwingSpeed** = Speed of the main hand
+* **OHSwingSpeed** = Speed of the off hand
+* **MHAverageDamage** = Low end damage plus high end damage divided by 2
+* **mAP** = melee attack power
+* **RaptorBonus** = Bonus damage added from raptor strike, 140 at max rank
+* **WindfuryAP** = Bonus AP added for a windfury extra attack
 
 White hits
 ---
+
+**Main hand swing**
+
+(mAP/14 * MHSwingSpeed + MHAverageDamage)
+
+**Off hand swing**
+
+(mAP/14 * OHSwingSpeed + OHAverageDamage)*0.5
+
+**Windfury Proc**
+
+((mAP + WindfuryAP)/14 * MHSwingSpeed + MHAverageDamage)
+
 
 Yellow hits
 ---
