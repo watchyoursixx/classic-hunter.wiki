@@ -4,7 +4,7 @@ Here you can find a list of all formulas for Classic Hunter as we currently know
 * [Melee Attacks](https://github.com/watchyoursixx/classic-hunter/wiki/All-Attack-Formulas-for-Hunter#melee-attacks)
   * [White hits]()
   * [Yellow hits]()
-* [Spells with Static Damage]()
+* [Pet Autos and Abilities]()
 
 Ranged Attacks
 ---
@@ -87,3 +87,24 @@ Yellow hits
 **Raptor Strike**
 
 (mAP/14 * MHSwingSpeed + OHAverageDamage + RaptorBonus)
+
+Pet Autos and Abilities
+---
+List of referenced variables
+* **PetBaseDPS** = Base dps before AP is added
+* **AP** = Attack Power
+* **HappinessMod** = pet happiness, 75%, 100% or 125%
+* **FamilyMod** = damage modifier based on pet family
+* **UnleashedFury** = talent that increases pet damage
+* **BestialWrath** = Talent ability that makes pet unstoppable and do 50% more damage
+* **OrcCommandMod** = 5% bonus to pet damage
+* **BeastMasterMod** = T0.5 Boots bonus 3% to pet damage
+* **AQGearMod** = AQ20 set gear bonus 3% to pet damage
+* **PetSwingSpeed** = Attack speed of pet
+
+
+**Auto attack**
+(PetBaseDPS + AP/14)* HappinessMod * FamilyMod * UnleashedFury * BestialWrath * OrcCommandMod * BeastmasterMod * AQGearMod * PetSwingSpeed
+
+**All other damaging abilities**
+RankDmg * HappinessMod * FamilyMod * UnleashedFury * BestialWrath * OrcCommandMod * BeastmasterMod * AQGearMod
