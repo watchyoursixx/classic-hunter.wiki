@@ -4,6 +4,7 @@ Everything we know about Ranged attack tables so far in WoW Classic.
 * [Possible Attack Rolls](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table/#possible-attack-rolls)
   * [Miss](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#miss)
   * [Critical Strike](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#critical-strike)
+  * [Block](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#block)
 * [Test Breakdown](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#test-breakdown)
   * [Target at +3 levels, +5 weapon skill (n=582)](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#target-at-3-levels-5-weapon-skill-n582)
   * [Target at +3 levels, +0 weapon skill (n=566)](https://github.com/watchyoursixx/classic-hunter/wiki/Ranged-Attack-Table#target-at-3-levels-0-weapon-skill-n566)
@@ -47,6 +48,12 @@ Critical Strike
 ---
 Referenced here: https://github.com/magey/classic-warrior/wiki/Attack-table#critical-strike
 > This means you still have -3% suppression (300-315)*0.2% to your critical strike chance even with +5 weapon skill vs. +3 levels mobs. Effectively, your crit suppression at +5 weapon skill vs. +3 mobs is -3.2% since your spell book crit will also include the 0.2% crit chance you get from the weapon skill (which will only work against players).
+
+Additionally, there is a -1.8% suppression for crit auras. If you have more than 0% crit from talents/buffs/gear (non-agility crit chance) you will be penalized up to 1.8% crit. This means if you have 2% crit from talents/buffs/gear you will observe only a 0.2% increase in crit chance. However if you have 10% as an example, it would still only be 1.8% so you would have 8.2% crit chance gained from that 10%.
+
+Block
+---
+It is possible for a ranged attack to be blocked. A block reduces the damage taken by a flat amount, either based on the target's level (PvE) or based on the target's block "rating" (PvP). The chance to block ranged attacks appears to be 4% based on the most recent combat log.
 
 Test Breakdown
 ---
