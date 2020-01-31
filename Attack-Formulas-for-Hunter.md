@@ -86,7 +86,7 @@ Yellow hits
 
 **Raptor Strike**
 
-* (mAP/14 * MHSwingSpeed + OHAverageDamage + RaptorBonus)
+* (mAP/14 * MHSwingSpeed + MHAverageDamage + RaptorBonus)
 
 Pet Autos and Abilities
 ---
