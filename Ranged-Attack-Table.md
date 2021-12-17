@@ -24,14 +24,14 @@ Source: https://us.forums.blizzard.com/en/wow/t/bug-hit-tables/185675/32
 
 Possible Attack Rolls
 ---
-Each time you attack a mob with a ranged attack, you have a chance to miss, get a critical strike, or hit. Currently it is unknown if all ranged attacks are on a 2 roll system, so for now we'll assume it is a 1 roll system. This basically just means the critical strike chance listed on your character sheet minus any crit suppression (see below for more on that) is the expected/observed critical chance over time. Ranged attacks also miss with a chance of 8% as detailed above from Blizzard. (see below for details)
+Each time you attack a mob with a ranged attack, you have a chance to miss, get a critical strike, or hit. All ranged attacks are on a 2 roll system. This basically just means the critical strike chance observed over time should be equivalent to `crit chance * (1 - hit chance)`. Ranged attacks also miss with a chance of 8% as detailed above from Blizzard. (see below for details)
 
 Miss
 ---
 All attacks have a 5% chance to miss against equal level targets with equal level attack skill, and increases based on skill disparity. Based on blizzard's statement and the results from [here](https://github.com/magey/classic-warrior/wiki/Attack-table) we know almost exactly how hit works. Summarized and referenced from that github:
 ```
 If the target is a mob and defense minus attack rating is 11 or more:
-    MissChance = 5% + (TargetLevel*5 - AttackerSkill) * 0.2%
+    MissChance = 5% + (TargetLevel*5 - AttackerSkill) * 0.4%
 
 If the target is a mob and defense minus attack rating is 10 or less:
     MissChance = 5% + (TargetLevel*5 - AttackerSkill) * 0.1%
@@ -53,7 +53,7 @@ Additionally, there is a -1.8% suppression for crit auras. If you have more than
 
 Block
 ---
-It is possible for a ranged attack to be blocked. A block reduces the damage taken by a flat amount, either based on the target's level (PvE) or based on the target's block "rating" (PvP). The chance to block ranged attacks appears to be 4% based on the most recent combat log.
+It is possible for a ranged attack to be blocked. A block reduces the damage taken by a flat amount, either based on the target's level (PvE) or based on the target's block "rating" (PvP). The chance to block ranged attacks appears to be 4% based on data recorded.
 
 Test Breakdown
 ---
