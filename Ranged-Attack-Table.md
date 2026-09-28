@@ -31,7 +31,7 @@ Miss
 All attacks have a 5% chance to miss against equal level targets with equal level attack skill, and increases based on skill disparity. Based on blizzard's statement and the results from [here](https://github.com/magey/classic-warrior/wiki/Attack-table) we know almost exactly how hit works. Summarized and referenced from that github:
 ```
 If the target is a mob and defense minus attack rating is 11 or more:
-    MissChance = 5% + (TargetLevel*5 - AttackerSkill) * 0.4%
+    MissChance = 5% + (TargetLevel*5 - AttackerSkill) * 0.2%
 
 If the target is a mob and defense minus attack rating is 10 or less:
     MissChance = 5% + (TargetLevel*5 - AttackerSkill) * 0.1%
